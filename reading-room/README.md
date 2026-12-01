@@ -1,0 +1,3 @@
+# The Reading Room
+CSCI 326 public library demonstration. Node 18+; no dependencies. Run `npm run dev` and open forwarded port 5173. Run `npm test` for data-service tests.
+Public homepage, visitor dashboard and librarian workspace share one local-storage dataset of 38 relations. Visitor identity selector is demo only, not authentication. Covers are original decorative CSS jackets, not publisher artwork. The librarian workspace retains the previous data service and administrative modules. Future MySQL integration requires a server-side API, authentication and transaction/constraint enforcement. Replace local service calls with authenticated API operations after agreeing on the final SQL schema. No live database or real payments.
